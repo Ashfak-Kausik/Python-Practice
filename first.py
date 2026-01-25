@@ -1,4 +1,10 @@
-print("Hello, World!")
-print("This is the first.py file.")
-print("It contains some basic Python code.")
-print("Goodbye, World!")
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+
+if num1 > num2:
+    print(f"{num1} is greater than {num2}")
+elif num2 > num1:
+    print(f"{num2} is greater than {num1}")
+else:
+    print("Both numbers are equal")
+
